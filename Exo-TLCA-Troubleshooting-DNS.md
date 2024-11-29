@@ -1,7 +1,19 @@
 # Situation 1
 ## Identification du problème
-Quand un ping est effectué du client vers google, je tombe sur l'erreur : "ping: google.com: Temporary failure in name resolution"
+Quand un ping est effectué du client vers google, je tombe sur l'erreur : "ping: google.com: Temporary failure in name resolution".
 
 ## Collecte des symptômes
-En faisant cette fois si un dig du client vers google, je me retrouve face à l'avertissement "WARNING: recursion requested but not available" M'indiquant que la récursion n'est pas disponible
+En faisant cette fois si un dig du client vers google, je me retrouve face à l'avertissement "WARNING: recursion requested but not available" M'indiquant que la récursion n'est pas disponible.
+
 ![image](https://github.com/user-attachments/assets/8087ebb8-aa63-4a54-9e66-450c3be41e12)
+
+## Description du problème
+La configuration DNS pose ici un soucis, en regardant le fichier "named.conf", je constate que le mauvais réseau a été indiqué dans le "allow-recursion".
+
+![image](https://github.com/user-attachments/assets/c38a1d1b-cb88-4c65-a7fb-c2d0037f2739)
+
+##Proposition de solution
+Je peux simplement changé dans "named.conf" le "192.168.1.0" en "192.168.0.0" pour faire fonctionner le ping vers "www.google.com"
+
+![image](https://github.com/user-attachments/assets/99d559a3-b436-473a-bcea-45042fe9f2a4)
+
