@@ -12,8 +12,8 @@ La configuration DNS pose ici un soucis, en regardant le fichier "named.conf", j
 
 ![image](https://github.com/user-attachments/assets/c38a1d1b-cb88-4c65-a7fb-c2d0037f2739)
 
-##Proposition de solution
-Je peux simplement changé dans "named.conf" le "192.168.1.0" en "192.168.0.0" pour faire fonctionner le ping vers "www.google.com"
+## Proposition de solution
+Je peux simplement changer dans "named.conf" le "192.168.1.0" en "192.168.0.0" pour faire fonctionner le ping vers "www.google.com".
 
 ![image](https://github.com/user-attachments/assets/99d559a3-b436-473a-bcea-45042fe9f2a4)
 
