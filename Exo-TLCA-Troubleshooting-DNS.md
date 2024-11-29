@@ -17,3 +17,20 @@ Je peux simplement changer dans "named.conf" le "192.168.1.0" en "192.168.0.0" p
 
 ![image](https://github.com/user-attachments/assets/99d559a3-b436-473a-bcea-45042fe9f2a4)
 
+
+# Situation 2
+## Identification du problème
+Quand un ping est effectué du client vers "www.google.com" tout fonctionne comme prévu.
+Ce n'est pas le cas, en revanche pour le ping du client vers "www.woodytoys.lab" qui me donne comme erreur : "ping: www.woodytoys.lab: Name or service not known'
+
+![image](https://github.com/user-attachments/assets/29ec1230-c2ce-4d4b-8fcf-66d6b90067cb)
+
+## Collecte des symptômes
+Je fais d'abord un dig depuis le client vers le SOA et tout se passe bien
+
+![image](https://github.com/user-attachments/assets/4d7e08cf-9a8a-4c51-a3eb-7ee473af6d67)
+
+Mais une fois que je fais un dig depuis le client pour passer par le résolveur, ça ne va plus, le domaine n'est pas trouvé
+
+
+
