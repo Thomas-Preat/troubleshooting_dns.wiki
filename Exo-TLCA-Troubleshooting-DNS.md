@@ -28,7 +28,7 @@ Ce n'est pas le cas, en revanche pour le ping du client vers "www.woodytoys.lab"
 ## Collecte des symptômes
 Je fais d'abord un dig depuis le client vers le SOA et tout se passe bien
 
-![image](https://github.com/user-attachments/assets/4d7e08cf-9a8a-4c51-a3eb-7ee473af6d67)
+![image](https://github.com/user-attachments/assets/26ac65ee-3348-413a-b466-bf77ea0c0d7a)
 
 Mais une fois que je fais un dig depuis le client pour passer par le résolveur, ça ne va plus, le domaine n'est pas trouvé
 
