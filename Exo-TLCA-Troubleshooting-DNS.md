@@ -41,12 +41,24 @@ En vérifiant les traces wireshark, le resolver n'intéragit pas avec le SOA mai
 En allant voir "named.conf" dans le SOA, je constate une mauvaise configuration des options, en effet, le "listen-on" est mit à "127.0.0.1"
 
 ![image](https://github.com/user-attachments/assets/bad52f68-9b7e-4424-81ff-9c2adb89c722)
-
+ 
 ## Proposition de solution
 
-Dans le "listen-on", j'ai changé l'adresse "127.0.0.1" par "any" pour ne plus qu'il n'écoute que sur une seule adresse, je peux maintenant faire un ping depuis le client sans soucis.
+Dans le "listen-on", j'ai changé l'adresse "127.0.0.1" par "any" pour ne plus qu'il n'écoute que sur une seule adresse, je peux maintenant faire un ping depuis le client sans soucis. Le dig depuis le client fonctionne également.
 
 ![image](https://github.com/user-attachments/assets/4e05fb43-a1ce-4dae-9f77-061c2e242f25)
 
 
+# Situtation 3
+## Indentification du problème
+
+Je commence par faire un ping depuis le client vers "www.google.com", tout fonctionne sans soucis.
+Si j'essaie de faire un ping depuis le client vers "www.woodytoys.lab", j'obtiens l'erreur "ping: www.woodytoys.lab: Name or service not known".
+
+![image](https://github.com/user-attachments/assets/25cb34bb-9323-4782-ae5c-56347d238ab7)
+
+##Collecte des symptômes
+
+Via wireshark, je vois que le resolver ne communique pas avec le SOA.
+Je vois également en faisant un dig sur le client pour le résolveur que le domaine n'est pas trouvé, alors qu'il l'est avec le dig sur le SOA.
 
