@@ -46,6 +46,7 @@ En allant voir "named.conf" dans le SOA, je constate une mauvaise configuration 
 
 Dans le "listen-on", j'ai changé l'adresse "127.0.0.1" par "any" pour ne plus qu'il n'écoute que sur une seule adresse, je peux maintenant faire un ping depuis le client sans soucis.
 
+![image](https://github.com/user-attachments/assets/4e05fb43-a1ce-4dae-9f77-061c2e242f25)
 
 
 
