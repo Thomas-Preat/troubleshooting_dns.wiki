@@ -26,11 +26,26 @@ Ce n'est pas le cas, en revanche pour le ping du client vers "www.woodytoys.lab"
 ![image](https://github.com/user-attachments/assets/29ec1230-c2ce-4d4b-8fcf-66d6b90067cb)
 
 ## Collecte des symptômes
-Je fais d'abord un dig depuis le client vers le SOA et tout se passe bien
+Je fais d'abord un dig depuis le client vers le SOA et tout se passe bien.
 
 ![image](https://github.com/user-attachments/assets/26ac65ee-3348-413a-b466-bf77ea0c0d7a)
 
-Mais une fois que je fais un dig depuis le client pour passer par le résolveur, ça ne va plus, le domaine n'est pas trouvé
+Mais une fois que je fais un dig depuis le client pour passer par le résolveur, ça ne va plus, le domaine n'est pas trouvé.
+
+![image](https://github.com/user-attachments/assets/3bb1bb47-24c0-4f06-a484-af0da672b8d0)
+
+En vérifiant les traces wireshark, le resolver n'intéragit pas avec le SOA mais il répond tout de même plusieurs fois.
+
+## Description du problème
+
+En allant voir "named.conf" dans le SOA, je constate une mauvaise configuration des options, en effet, le "listen-on" est mit à "127.0.0.1"
+
+![image](https://github.com/user-attachments/assets/bad52f68-9b7e-4424-81ff-9c2adb89c722)
+
+## Proposition de solution
+
+Dans le "listen-on", j'ai changé l'adresse "127.0.0.1" par "any" pour ne plus qu'il n'écoute que sur une seule adresse, je peux maintenant faire un ping depuis le client sans soucis.
+
 
 
 
