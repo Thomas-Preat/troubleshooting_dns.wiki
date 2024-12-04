@@ -93,6 +93,9 @@ zone "woodytoys.lab" IN{
     forward only;
 };
 
+![image](https://github.com/user-attachments/assets/4c10855a-aeeb-4f3b-91ff-9c443e42ae5a)
+
+
 Et je peux ainsi faire un ping depuis le client vers "www.woodytoys.lab".
 
 ![image](https://github.com/user-attachments/assets/cc31127a-5cc9-4932-8ea6-a65d76a46a8c)
