@@ -63,9 +63,14 @@ Si j'essaie de faire un ping depuis le client vers "www.woodytoys.lab", j'obtien
 ## Collecte des symptômes
 
 Via wireshark, je vois que le resolver ne communique pas avec le SOA.
-Je vois également en faisant un dig sur le client pour le résolveur que le domaine n'est pas trouvé, alors qu'il l'est avec le dig sur le SOA.
+Je vois également en faisant un dig sur le client pour le résolveur que le domaine n'est pas trouvé, 
 
 ![image](https://github.com/user-attachments/assets/18741a24-a3da-449c-9c82-b48dbb9d974b)
+
+Le domaine est bien trouvé avec le dig sur le SOA.
+
+![image](https://github.com/user-attachments/assets/8d686b61-a1e5-427f-93ff-d51cb63114b5)
+
 
 ## Description du problème
 
