@@ -85,15 +85,9 @@ En analysant le fichier "named.conf" du resolver, je vois que le resolver ne pou
 
 ## Proposition de solution
 
-Dans le fichier "named.conf", J'ai créé une nouvelle zone :
+Dans le fichier "named.conf" du resolver, j'indique les zones qui lui permettent de communiquer.
 
-zone "woodytoys.lab" IN{
-    type forward;
-    forwarders{192.198.0.3};
-    forward only;
-};
-
-![image](https://github.com/user-attachments/assets/4c10855a-aeeb-4f3b-91ff-9c443e42ae5a)
+![image](https://github.com/user-attachments/assets/232d71c1-4a54-4c30-b6ea-521f6e10f409)
 
 
 Et je peux ainsi faire un ping depuis le client vers "www.woodytoys.lab".
