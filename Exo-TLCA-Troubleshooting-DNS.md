@@ -62,19 +62,24 @@ Si j'essaie de faire un ping depuis le client vers "www.woodytoys.lab", j'obtien
 
 ## Collecte des symptômes
 
-Via wireshark, je vois que le resolver ne communique pas avec le SOA.
-Je vois également en faisant un dig sur le client pour le résolveur que le domaine n'est pas trouvé, 
+
+Je commence par faire un dig sur le client pour le résolveur, le domaine n'est pas trouvé, 
 
 ![image](https://github.com/user-attachments/assets/18741a24-a3da-449c-9c82-b48dbb9d974b)
 
 Le domaine est bien trouvé avec le dig sur le SOA.
 
-![image](https://github.com/user-attachments/assets/8d686b61-a1e5-427f-93ff-d51cb63114b5)
+![image](https://github.com/user-attachments/assets/8fed5254-50b3-4c48-b0ea-598e85186e8b)
 
 
 ## Description du problème
 
-En analysant le fichier "named.conf" du resolver, je constate que le resolver ne pourrait pas forwarder les requêtes vers le SOA car la configuration de sa zone ne le spécifie pas.
+En regardant la trace de mon dig sur wireshark, je constate qu'il ne trouve pas le nom de domaine "www.woodytoys.lab"
+
+![image](https://github.com/user-attachments/assets/93a2b68c-388a-4093-9a52-dcab68d6ce43)
+
+
+En analysant le fichier "named.conf" du resolver, je vois que le resolver ne pourrait pas forwarder les requêtes vers le SOA car la configuration de sa zone ne le spécifie pas.
 
 ![image](https://github.com/user-attachments/assets/4bb87161-3285-466f-86d2-6258c415cc7f)
 
